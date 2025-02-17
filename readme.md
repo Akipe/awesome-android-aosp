@@ -166,6 +166,7 @@ There are also nice complete guide in videos available at [channel_videos.md](ch
 * [Android device configuration for AOSP](https://stackoverflow.com/questions/11352709/android-device-configuration-for-aosp/11353248#11353248)
 * [How To Setup And Use Fastboot](https://forum.xda-developers.com/t/guide-how-to-setup-and-use-fastboot.2277112/)
 * [Android Platform (AOSP) Development (Part 1): Getting Started](https://scribe.bus-hit.me/android-platform-aosp-development-part-1-getting-started-55e2c5af07dd)
+* [The Starter kit for Android Platform Engineering (2024)](https://siddroid.com/post/android/the-starter-kit-for-android-platform-engineering)
 
 #### General
 
