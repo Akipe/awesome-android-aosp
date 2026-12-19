@@ -941,6 +941,7 @@ There are also nice complete guide in videos available at [channel_videos.md](ch
 * [JURASSIC Universal Android Tool](https://forum.xda-developers.com/t/tool-sharing-jurassic-universal-android-tool-v-5-0-2-universal-win.3282400/)
 * [DualBootPatcher](https://forum.xda-developers.com/t/guide-dualbootpatcher-use-build-from-source-using-docker-travis-and-add-new-devices.3663076/)
 * [repo](https://android.googlesource.com/tools/repo)) - Official tool for managing Android Git repositories.
+* [ADBScope](https://adb.without202.org) - Free browser-local Rust/WASM analyzer for AOSP bugreport.zip, logcat, ANR deadlock cycles, native tombstones, SELinux AVC to `.te` allow rules, Camera HAL, Display/HWC, and HDMI/USB logs (zero upload).
 
 ### Generator
 
